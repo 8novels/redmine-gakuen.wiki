@@ -1,12 +1,17 @@
 # 用語集
 
-## ロール
-管理者
+## ロール(Role)
 
-開発者
+管理者(Manager)  
 
-報告者
 
-非メンバー
+開発者(Developer)  
 
-匿名ユーザー
+
+報告者(Reporter)  
+
+
+非メンバー(Non member)  
+
+
+匿名ユーザー(Anonymous)  
